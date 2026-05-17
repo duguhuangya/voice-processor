@@ -1,0 +1,12 @@
+flask
+resemble-enhance
+funasr
+torch
+torchaudio
+librosa
+soundfile
+numpy
+pydub
+audioop-lts
+werkzeug
+gunicorn
